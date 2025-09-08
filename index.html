@@ -1,80 +1,218 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<title>Minimercado do Seu João</title> <!--COMENTARIO AQUI-->
 
 <head>
-    <meta charset="UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minimercado do Seu João</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<div>
 
-    <body>
-        <header>
-            <h1> Minimercado do Seu João</h1>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="produtos.html">Produtos</a></li>
-                    <li><a href="index.html#promo">Promoção</a></li>
-                    <li><a href="servicos.html">Serviços</a></li>
-                    <li><a href="contato.html">Contato</a></li>
-                </ul>
-            </nav>
-        </header>
-        <hr>
-        <br>
-        <main>
-            <h3>Bem-vindo ao nosso Minimercado, agora na versão online, aqui temos as melhores ofertas com a melhor
-                qualidade.</h3>
-            <br>
+<body>
 
-            <section id="promo">
-                <h2>PROMOÇÃO DA SEMANA</h2>
-                <h4>Toda semana temos 2 produtos com preços imbatíveis!!</h4>
-                <table cellpadding="10" cellspacing="0">
-                    <tr>
-                        <td>
-                                <h4>Detergente</h4>
-                                <figure>
-                                    <img src="https://applicativa-marketplace-prod.s3.amazonaws.com/produtos/detergente-lquido-neutro-yp-500ml-0-7896098900208.webp"
-                                        alt="Image Ilustrativa" width="200" height="200">
-                                    <figcaption>PROMOÇÃO!</figcaption>
-                                    <figcaption>Valor da unidade: de <s>R$3,90</s> por 1,90</figcaption>
-                                </figure>
-                                <p>Descrição: Detergente 500ml, ideal para lavar louças.</p>
-                        </td>
-                        <td>
-                                <h4>Batata frita</h4>
-                                <figure>
-                                    <img src="https://mercantilnovaera.vtexassets.com/arquivos/ids/217283-800-450?v=638536420423800000&width=800&height=450&aspect=true"
-                                        alt="Image Ilustrativa" width="300" height="200">
-                                    <figcaption>PROMOÇÃO!</figcaption>
-                                    <figcaption>Valor da unidade: de <s>R$12,90</s> por 9,90</figcaption>
-                                </figure>
-                                <p>Descrição: Batata frita pronta para airfry.</p>
-                        </td>
-                    </tr>
-                </table>
-            </section>            
-            <h2>Categorias
-                </h3>
-                <ul>
-                    <li><a href="produtos.html#frutas">Frutas</a></li>
-                    <li><a href="produtos.html#limpeza">Limpeza</a></li>
-                    <li><a href="produtos.html#congelados">Congelados</a></li>
-                </ul>
-                <h2>Serviços</h2>
-                <ul>
-                    <li><a href="servicos.html#retirada">Retirada no Local</a></li>
-                    <li><a href="servicos.html#tele">Tele-entrega</a></li>
-                </ul>
-        </main>
-        <footer>
-            <hr>
-            <p>Minimercado do Seu João. Todos os direitos reservados.</p>
-            <p>Analise e Desenvolvimentos de Sistemas - PUC-RS | Fundamentos de Sistemas Web Fase 1</p>
-            <p>Contato (51)99999-9999 | Minimercado@seujoao.com</p>
-            <p>&copy; 2025</p>
-        </footer>
-    </body>
-</div>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="Página inicial Minimercado do Seu João">
+        🛒 <span>Minimercado do Seu João</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+        aria-controls="navMain" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#promo">Promoções</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-light py-4 border-bottom">
+    <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+      <div>
+        <h1 class="h3 hero-title mb-1" data-greeting>Bem-vindo</h1>
+        <p class="mb-0 text-secondary">Melhor qualidade e preço, agora também online.</p>
+      </div>
+      <div class="text-md-end">
+        <span class="badge text-bg-primary">Agora: <span data-clock>--/--/---- --:--</span></span>
+      </div>
+    </div>
+  </header>
+  <section>
+    <!-- Carousel -->
+    <div id="carouselExemplos" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- The slideshow/carousel -->
+      <div class="carousel-inner">
+        <div class="carousel-item img-responsive active">
+          <img src="https://www.shutterstock.com/image-photo/food-collage-various-fresh-fruits-600nw-1891082086.jpg"
+            alt="Seleção de Frutas" class="d-block w-100">
+          <div class="carousel-caption">
+            <h3>Frutas e Verduras sempre frescas.
+            </h3>
+          </div>
+        </div>
+        <div class="carousel-item img-responsive">
+          <img
+            src="https://araquimicaonline.com.br/cdn/shop/files/banner-produtos-limpeza.jpg?v=1723124404&width=3840"
+            alt="Diversos produtos de limpeza" class="d-block w-100">
+          <div class="carousel-caption">
+            <h3>Todos os produtos de limpeza que a sua casa precisa.
+            </h3>
+          </div>
+        </div>
+        <div class="carousel-item img-responsive">
+          <img
+            src="https://lh4.googleusercontent.com/proxy/GU4OD0zxrvmqxe1uPZIpQGJXTIPhFnq9VAXRVvS_DZkzBaOMwtKAOL20Yc0tkfonZZChTQOKHS2-xZGy93LI0CfU38CDxNJggqhl2eSYxPlkfn67RS1U6DhQ_CHd-45U"
+            alt="Frango congelado" class="d-block w-100">
+          <div class="carousel-caption">
+            <h3>Os melhores de frango congelado voce encontra aqui.</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicators/dots -->
+      <a class="carousel-control-prev" data-bs-target="#carouselExemplos" role="button" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Anterior</span>
+      </a>
+      <a class="carousel-control-next" data-bs-target="#carouselExemplos" role="button" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Próximo</span>
+      </a>
+    </div>
+  </section>
+  <main id="conteudo">
+    <section class="container my-5">
+      <div class="row g-2">
+        <div class="col-md-6">
+          <a href="produtos.html#limpeza" class="text-decoration-none">
+            <div class="card product-card h-100 shadow-sm" data-card-focus>
+              <span class="badge text-bg-danger badge-promo">PROMO</span>
+              <img
+                src="https://applicativa-marketplace-prod.s3.amazonaws.com/produtos/detergente-lquido-neutro-yp-500ml-0-7896098900208.webp"
+                class="card-img-top" alt="Detergente 500ml para lavar louças">
+              <div class="card-body">
+                <h3 class="h6">Detergente 500ml</h3>
+                <p class="card-text small text-secondary">De R$ <s>12,90</s></p>
+                <p>Por R$ <b>9,90</b></p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-6">
+          <a href="produtos.html#limpeza" class="text-decoration-none">
+            <div class="card product-card h-100 shadow-sm" data-card-focus>
+              <span class="badge text-bg-danger badge-promo">PROMO</span>
+              <img src="https://www.sadia.com.br/assets/images/_/products/2f7d31bb215c0a3a967183c659b054a80e4a136d.webp"
+                class="card-img-top" alt="Batata frita congelada.">
+              <div class="card-body">
+                <h3 class="h6">Batata Frita pronta para Airfry</h3>
+                <p class="card-text small text-secondary">De R$ <s>3,90</s></p>
+                <p>Por R$ <b>1,90</b></p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Atalhos -->
+    <section class="container my-5">
+      <div class="row g-3">
+        <div class="col-sm-4">
+          <a href="produtos.html#frutas" class="text-decoration-none">
+            <div class="card product-card h-100 shadow-sm" data-card-focus>
+              <span class="badge text-bg-danger badge-promo">Novidade</span>
+              <img
+                src="https://fly.metroimg.com/upload/q_85%2Cw_700/https%3A//uploads.metroimg.com/wp-content/uploads/2024/06/27171710/Diferentes-tipos-de-macas.jpg"
+                class="card-img-top" alt="Vários tipos de maçã">
+              <div class="card-body">
+                <h3 class="h6">Frutas</h3>
+                <p class="card-text small text-secondary">Seleção do dia.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-4">
+          <a href="produtos.html#limpeza" class="text-decoration-none">
+            <div class="card product-card h-100 shadow-sm" data-card-focus>
+              <img
+                src="https://applicativa-marketplace-prod.s3.amazonaws.com/produtos/detergente-lquido-neutro-yp-500ml-0-7896098900208.webp"
+                width="100" height="50" class="card-img-top" alt="Produtos de limpeza próximos a uma pia">
+              <div class="card-img">
+                <h3 class="h6">Limpeza</h3>
+                <p class="card-text small text-secondary">Preço baixo de verdade.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-4">
+          <a href="produtos.html#congelados" class="text-decoration-none">
+            <div class="card product-card h-100 shadow-sm" data-card-focus>
+              <img src="https://www.sadia.com.br/assets/images/_/products/2f7d31bb215c0a3a967183c659b054a80e4a136d.webp"
+                class="card-img-top" alt="Batata frita crocante">
+              <div class="card-body">
+                <h3 class="h6">Congelados</h3>
+                <p class="card-text small text-secondary">Promoções da semana.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-5 pt-4 pb-5">
+    <div class="container small">
+      <div class="row g-3 align-items-center">
+        <div class="col-md">
+          <p class="mb-0">Minimercado do Seu João — Todos os direitos reservados.</p>
+          <p class="mb-0">Fundamentos de Sistemas Web — Fase 2</p>
+          <p class="mb-0">&copy; 2025</p>
+          <p class="mb-0">Autor: Riky Gonzatti | PUC-RS Analise e Desenvolvimento de Sistemas</p>
+        </div>
+        <div class="col-md text-md-end">
+          <a href="contato.html" class="link-light">Fale Conosco</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Relógio e saudação
+    function updateClock() {
+      const elClock = document.querySelector('[data-clock]');
+      const elGreeting = document.querySelector('[data-greeting]');
+      if (!elClock || !elGreeting) return;
+
+      const now = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      const d = pad(now.getDate());
+      const m = pad(now.getMonth() + 1);
+      const y = now.getFullYear();
+      const hh = pad(now.getHours());
+      const mm = pad(now.getMinutes());
+
+      elClock.textContent = `${d}/${m}/${y} ${hh}:${mm}`;
+
+      const h = now.getHours();
+      const greeting =
+        h < 6 ? 'Boa madrugada' :
+          h < 12 ? 'Bom dia' :
+            h < 18 ? 'Boa tarde' : 'Boa noite';
+      elGreeting.textContent = greeting;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+  </script>
+</body>
+
 </html>

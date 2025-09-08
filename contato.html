@@ -1,36 +1,131 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<title>Minimercado do Seu João</title> <!--COMENTARIO AQUI-->
-
 <head>
-    <meta charset="UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro e Agendamento — Minimercado do Seu João</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<div>
-    <body>
-        <header>
-            <h1> Minimercado do Seu João</h1>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="produtos.html">Produtos</a></li>
-                    <li><a href="index.html#promo">Promoção</a></li>
-                    <li><a href="servicos.html">Serviços</a></li>
-                    <li><a href="contato.html">Contato</a></li>
-                </ul>
-            </nav>
-        </header>
-        <hr>
-        <br>
-        <main>
-            <h2>Fale Conosco</h2>
-        </main>
-        <footer>
-            <hr>
-            <p>Minimercado do Seu João. Todos os direitos reservados.</p>
-            <p>Analise e Desenvolvimentos de Sistemas - PUC-RS | Fundamentos de Sistemas Web Fase 1</p>
-            <p>Contato (51)99999-9999 | Minimercado@seujoao.com</p>
-            <p>&copy; 2025</p>
-        </footer>
-    </body>
-</div>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🛒 Minimercado do Seu João</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#promo">Promoções</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ 
+  <main class="container my-4">
+    <h1 class="h4 mb-4">Cadastro do Cliente & Agendamento</h1>
+    <form id="formCadastro" class="needs-validation" novalidate aria-describedby="formHelp">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="nome" class="form-label">Nome completo <span class="required" aria-hidden="true">*</span></label>
+          <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu nome" required aria-required="true">
+          <div class="invalid-feedback">Informe seu nome.</div>
+        </div>
+        <div class="col-md-3">
+          <label for="telefone" class="form-label">Telefone</label>
+          <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="(51) 99999-9999">
+        </div>
+
+        <div class="col-md-6">
+          <label for="email" class="form-label">E-mail <span class="required" aria-hidden="true">*</span></label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="voce@exemplo.com" required aria-required="true">
+          <div class="invalid-feedback">Informe um e-mail válido.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="endereco" class="form-label">Endereço</label>
+          <input type="text" class="form-control" id="endereco" name="endereco" placeholder="Rua, número, bairro">
+        </div>
+
+        <div class="col-md-4">
+          <span class="form-label d-block">Sexo</span>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="sexo" id="sexoM" value="Masculino">
+            <label class="form-check-label" for="sexoM">Masculino</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="sexo" id="sexoF" value="Feminino">
+            <label class="form-check-label" for="sexoF">Feminino</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="sexo" id="sexoO" value="Outro">
+            <label class="form-check-label" for="sexoO">Outro</label>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <label for="servico" class="form-label">Serviço <span class="required" aria-hidden="true">*</span></label>
+          <select class="form-select" id="servico" name="servico" required aria-required="true">
+            <option value="" selected disabled>Escolha...</option>
+            <option value="Retirada no local">Retirada no local</option>
+            <option value="Tele-entrega">Tele-entrega</option>
+          </select>
+          <div class="invalid-feedback">Selecione uma opção.</div>
+        </div>
+
+        <div class="col-md-2">
+          <label for="dataAgendamento" class="form-label">Data <span class="required" aria-hidden="true">*</span></label>
+          <input type="date" class="form-control" id="dataAgendamento" name="dataAgendamento" required aria-required="true">
+          <div class="invalid-feedback">Escolha a data.</div>
+        </div>
+        <div class="col-md-2">
+          <label for="horaAgendamento" class="form-label">Hora <span class="required" aria-hidden="true">*</span></label>
+          <input type="time" class="form-control" id="horaAgendamento" name="horaAgendamento" required aria-required="true">
+          <div class="invalid-feedback">Escolha a hora.</div>
+        </div>
+
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter" value="sim">
+            <label class="form-check-label" for="newsletter">
+              Quero receber ofertas por e-mail
+            </label>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="aceite" name="aceite" value="sim" required aria-required="true">
+            <label class="form-check-label" for="aceite">
+              Li e aceito os termos de uso <span class="required" aria-hidden="true">*</span>
+            </label>
+            <div class="invalid-feedback">Você deve aceitar os termos para continuar.</div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <button class="btn btn-primary" type="submit">Cadastrar & Agendar</button>
+        </div>
+      </div>
+
+      <p id="formHelp" class="form-text mt-2">Campos marcados com * são obrigatórios.</p>
+    </form>
+
+    <div id="resumoCadastro" class="mt-4" aria-live="polite"></div>
+  </main>
+
+  <footer class="mt-5 pt-4 pb-5">
+    <div class="container small">
+      <p class="mb-0">Minimercado do Seu João — Todos os direitos reservados.</p>
+      <p class="mb-0">&copy; 2025</p>
+      <p class="mb-0">Autor: Riky Gonzatti | PUC-RS Analise e Desenvolvimento de Sistemas</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
 </html>
